@@ -1,0 +1,15 @@
+C:\GitGeekBrains\DZBinare\bin\Debug\net8.0\DZBinare.exe
+C:\GitGeekBrains\DZBinare\bin\Debug\net8.0\DZBinare.deps.json
+C:\GitGeekBrains\DZBinare\bin\Debug\net8.0\DZBinare.runtimeconfig.json
+C:\GitGeekBrains\DZBinare\bin\Debug\net8.0\DZBinare.dll
+C:\GitGeekBrains\DZBinare\bin\Debug\net8.0\DZBinare.pdb
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.GeneratedMSBuildEditorConfig.editorconfig
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.AssemblyInfoInputs.cache
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.AssemblyInfo.cs
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.csproj.CoreCompileInputs.cache
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.sourcelink.json
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.dll
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\refint\DZBinare.dll
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.pdb
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\DZBinare.genruntimeconfig.cache
+C:\GitGeekBrains\DZBinare\obj\Debug\net8.0\ref\DZBinare.dll
